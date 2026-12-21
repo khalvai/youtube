@@ -1,7 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   // The Worker's name in your Cloudflare dashboard.
-  "name": "youtube-khalvai",
+  "name": "youtube",
   // Built by `opennextjs-cloudflare build` — don't change these two.
   "main": ".open-next/worker.js",
   "assets": {
@@ -12,7 +12,7 @@
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   // Lets the Worker call itself (used by OpenNext for some caching paths).
   // Must match "name" above.
-  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "youtube-khalvai" }],
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "youtube" }],
   // Serve the site on your own domain. khalvai.com is already a Cloudflare zone,
   // so `wrangler deploy` creates the DNS record and HTTPS certificate for you.
   "routes": [{ "pattern": "youtube.khalvai.com", "custom_domain": true }],
