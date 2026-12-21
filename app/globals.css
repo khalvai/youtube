@@ -1,26 +1,29 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
+/* Theme matched to khalvai.com (its dark palette).
+   Use these as Tailwind classes: bg-background, text-muted, bg-surface, border-border, ... */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: #110f0e; /* warm near-black page */
+  --color-foreground: #f2f0ec; /* warm off-white text */
+  --color-surface: #232120; /* cards, chips, panels */
+  --color-surface-hover: #2c2a28;
+  --color-muted: #a8a49e; /* secondary text */
+  --color-subtle: #78736e; /* tertiary text */
+  --color-border: rgb(242 240 236 / 0.15);
+  /* Gold, used like khalvai.com does: only for the text-selection highlight.
+     Everything visible stays warm neutral. */
+  --color-primary: #ffcb59;
+
+  --radius-xl: 0.625rem;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Spotlight Sentient", Georgia, "Times New Roman", serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  color-scheme: dark;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+::selection {
+  background: rgb(255 203 89 / 0.4);
 }
